@@ -1,0 +1,83 @@
+.container {
+    overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100vw;
+}
+
+td {
+  text-align: center;
+  padding: 0.3em;
+}
+
+tr[class="in-progress"] {
+background-image: linear-gradient(hsl(40, 100%, 85%, 0.60), hsl(40, 100%, 65%, 0.6));
+}
+
+tr[class="read"] {
+background-image: linear-gradient(rgba(179, 255, 179, 0.6), rgba(77, 255, 107, 0.6));
+}
+
+tr[class="to-read"] {
+background-image: linear-gradient(rgba(245, 149, 149, 0.6), rgba(255, 0, 0, 0.6));
+}
+
+th {
+  background-image: linear-gradient(rgba(113, 97, 255, 0.6), rgba(0, 30, 255, 0.713));
+}
+
+span {
+  display: inline-block;
+}
+
+tr[class="in-progress"] span[class="status"] {
+  border: 0.1em solid hsl(40, 90%, 40%);
+  background-image: linear-gradient(rgb(255, 214, 50), rgb(253, 245, 0));
+}
+
+tr[class="read"] span[class="status"] {
+  border: 0.1em solid hsl(40, 90%, 40%);
+  background-image: linear-gradient(rgb(255, 214, 50), rgb(253, 245, 0));
+}
+
+tr[class="to-read"] span[class="status"] {
+  border: 0.1em solid hsl(40, 90%, 40%);
+  background-image: linear-gradient(rgb(255, 214, 50), rgb(253, 245, 0));
+}
+
+span[class="status"], span[class^="rate"] {
+  height: 1.85em;
+  width: 7em;
+  padding: 0.3em;
+}
+
+span[class^="rate"] {
+  border-radius: 80%/10%;
+}
+
+span[class="status"] {
+  border-radius: 20%/60%;  
+}
+
+span[class^="rate"] > span {
+  border: 0.1em solid hsl(0, 0%, 50%);
+  border-radius: 50%;
+  background-color: hsl(0, 15%, 95%);
+  height: 100%;
+  width: 20%;
+  margin: 0.1em;
+}
+
+span[class~="one"] :first-child {
+  background-image: linear-gradient(rgb(255, 214, 50), rgb(253, 245, 0));
+}
+
+span[class~="two"] :nth-child(1), span[class~="two"] :nth-child(2) {
+  background-image: linear-gradient(rgb(255, 214, 50), rgb(253, 245, 0));
+}
+
+span[class~="three"] span {
+  background-image: linear-gradient(rgb(255, 214, 50), rgb(253, 245, 0));  
+}
